@@ -86,4 +86,5 @@ This project reflects my understanding of the machine learning workflow and my a
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/titanic-survival-prediction.git
+   git clone https://github.com/ArthuuRRRR/titanic-survival-prediction.git
+
