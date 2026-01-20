@@ -51,8 +51,8 @@ The project follows a complete machine learning pipeline:
 2. **Modeling**
    - Supervised classification models
    - Model training and validation
-   - Hyperparameter tuning (if applicable)
-
+   - Hyperparameter tuning
+     
 3. **Evaluation**
    - Accuracy
    - Confusion matrix
